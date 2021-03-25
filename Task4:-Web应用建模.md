@@ -17,3 +17,6 @@
 ![](http://r.photo.store.qq.com/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEICMDcxEXqX8coFQuHPwhIKsc3dpVPwQOknb.PfF*U3F9v.hA5cY8H5ZwCEi9PEaQxMW1sfd.yoTDHweKhqI0uc!/r)
 ### 超文本
 ### 适应性
+**静态**
+
+**动态**
