@@ -19,5 +19,5 @@
 ### 适应性
 **静态**
 ![]
-(http://m.qpic.cn/psc?/V50PlAlu2ZYMcP0rOnpc3IOAYh2hvSTc/45NBuzDIW489QBoVep5mcaqePG4JCKXUcTMNW3OFlTQP45m9nZqwFyGZCFGcudmez8I82WrKmegPf3XpIRTLr7Fa1ZQuoYaMJcoCqFrsCL0!/b&bo=ygLYAgAAAAADFyA!&rf=viewer_4&t=5/r)
+(http://m.qpic.cn/psc?/V50PlAlu2ZYMcP0rOnpc3IOAYh2hvSTc/45NBuzDIW489QBoVep5mcaqePG4JCKXUcTMNW3OFlTQP45m9nZqwFyGZCFGcudmez8I82WrKmegPf3XpIRTLr7Fa1ZQuoYaMJcoCqFrsCL0!/b&bo=ygLYAgAAAAADFyA!&rf=viewer_4&t=5)
 **动态**
