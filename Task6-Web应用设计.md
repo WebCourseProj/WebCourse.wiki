@@ -2,7 +2,7 @@
 对于功能模块，我们将其分为学生系统和管理员系统：
 
  ![](http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEE8zFa*qgtakZ4JTEJLSaBkKZWM*gM4DoGL.tI6Lwy5ka8PXtxRnrOZqGkn2drnyUnzeAg9qS5EFAjzwyKGT2ag!/b&bo=tAICAgAAAAADF4Q!&rf=viewer_4)
-###学生系统：
+### 学生系统：
  
 1.1 用户功能模块：学生系统其他功能的前提，包含基本的用户注册、用户登录、账户信息修改功能。用户第一次使用前需要先进行注册（西电统一身份认证）；输入账号密码进行登录后才可以使用考试功能和个人中心功能。登录后可以在个人账号信息页面修改个人信息。
 
@@ -17,7 +17,7 @@
  ![](http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEBzIYW2TtVUhvlnzm3ph74fld.7QRrZFkjTfU8bzxgKE1pOh*77HyTtNPlzuo9TKzZKSEYYwcaYiJii8u9FFnU0!/b&bo=zAK1AAAAAAADF0k!&rf=viewer_4)
 
 
-###管理员（教师）系统：
+### 管理员（教师）系统：
   ![](http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEMymQ4MAdIX6s8NJ8I89hyozG4IC5V5beX3igP*kNDuYflh1TmHO2vflgBFHYE3gDYY6jZil3WcpjZ7M6nJ3WQs!/b&bo=jQIAAgAAAAADF78!&rf=viewer_4)
 
 2.1 管理员功能模块：除了基本的注册和登录以外，管理员模块还具有用户管理功能，能够让管理员对学生账户进行管理
