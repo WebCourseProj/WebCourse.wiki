@@ -34,7 +34,7 @@
 
 2、Redis用于实现缓存功能，提升系统性能。
 ## 二、展示图
-http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEMQxmvmcT8jwK.fdWuAVLU*INcz8pRHwCgLEKCbnl6D41EAdJNRzqiShAEZc.WvO4mNMBPd.rtbECVX1AOV00r4!/b&bo=9gHfAgAAAAADFxg!&rf=viewer_4
+![](http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEMQxmvmcT8jwK.fdWuAVLU*INcz8pRHwCgLEKCbnl6D41EAdJNRzqiShAEZc.WvO4mNMBPd.rtbECVX1AOV00r4!/b&bo=9gHfAgAAAAADFxg!&rf=viewer_4)
+![](http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEG4CN3bO3UXluYUZIh3UP*iUvPYTWRZvSOw0j5ZZF9Z.fXVMQgKAzuiJ87w4HjpCUe9YkcNDfKzLFS0SptCTj3M!/b&bo=9wEBAwAAAAADF8Y!&rf=viewer_4)
 
-http://m.qpic.cn/psc?/V52lgh6r29H1jF3UCqOm3v3MtZ2rAGLT/TmEUgtj9EK6.7V8ajmQrEG4CN3bO3UXluYUZIh3UP*iUvPYTWRZvSOw0j5ZZF9Z.fXVMQgKAzuiJ87w4HjpCUe9YkcNDfKzLFS0SptCTj3M!/b&bo=9wEBAwAAAAADF8Y!&rf=viewer_4
 
